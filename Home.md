@@ -1,1 +1,1 @@
-[[https://github.com/tsointsoin/midiseq-l2ork/blob/master/img/midiseq-l2ork.png|alt=midiseq-l2ork]]
+[[https://github.com/tsointsoin/midiseq-l2ork/blob/master/midiseq-l2ork.png|alt=midiseq-l2ork]]
